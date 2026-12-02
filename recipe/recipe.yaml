@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: skillspector
-  version: "2.13.4"
+  version: "2.13.8"
   python_min: "3.12"
 
 package:
@@ -12,7 +12,7 @@ package:
 source:
   # not published on PyPI; built from the GitHub release tag
   url: https://github.com/NVIDIA/SkillSpector/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 0dae54aa348a2fc9dcfd870e4f73c1896c91eded7b4907a47ea596761acf3bfd
+  sha256: ad1a39fc8fd76fd9367d3c8e6177881dee8a65ad1847272b8a72c06d8ed5ae64
   patches:
     # upstream pins pywhatwgurl==0.1.1; conda-forge has 0.1.2 (same 0.1 API)
     - 0001-relax-pywhatwgurl-pin.patch
